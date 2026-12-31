@@ -16,7 +16,7 @@ build:
     - win
     - match(python, "<3.11")
     - not match(geant4, "11.3.*")
-  number: 0
+  number: 1
 
 requirements:
   build:
@@ -71,7 +71,7 @@ requirements:
     - legend-pydataobj >=2
     - legend-lh5io >=0.2
     - pyg4ometry
-    - pygama >=2.2.3
+    - pygama >=2.7.1
     - colorlog
     - rich
     - mplhep
